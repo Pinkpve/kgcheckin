@@ -2,7 +2,7 @@ name: main
 on:
   workflow_dispatch:
   schedule:
-    - cron: 1 08 * * *
+    - cron: 1 16 * * *
 
 jobs:
   run:
